@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="gallery.js" defer></script>
+</head>
+<body onload="addTabIndex()">
+    <main>
+        <h1>Accessible Interactive Photo Gallery</h1>
+        <p id="instructions">Move your mouse over a photo, or use Tab and Shift + Tab to explore the gallery.</p>
+        <div id="image"><span id="description" aria-live="polite">Hover over an image below to display here</span></div>
+        <h2>Explore six photographs</h2>
+        <div class="gallery" aria-describedby="instructions">
+            <img class="preview" src="images/coffee.jpg" alt="A cup of coffee on a wooden table"
+                 onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img class="preview" src="images/chelsea.jpg" alt="A curious tabby cat looking to the side"
+                 onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img class="preview" src="images/rocket.jpg" alt="A rocket launching into the night sky"
+                 onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img class="preview" src="images/astronaut.jpg" alt="An astronaut wearing an orange space suit"
+                 onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img class="preview" src="images/camera.jpg" alt="A person standing beside a camera on a tripod"
+                 onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img class="preview" src="images/galaxies.jpg" alt="Colorful distant galaxies in a deep field of space"
+                 onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        </div>
+        <p class="credits">Photo credits: Rachel Michetti, Stefan van der Walt, SpaceX, NASA and Lav Varshney. Sample images via <a href="https://scikit-image.org/docs/stable/api/skimage.data.html">scikit-image sample data and image credits</a>.</p>
+    </main>
+</body>
+</html>
